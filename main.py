@@ -670,6 +670,9 @@ class Lution(tk.Tk):
                  font=("TkDefaultFont", 18, "bold"),
                  anchor="w").pack(anchor="w", pady=(0, 8))
 
+        if name == "Home":
+            stretch.build_ui(page).pack(anchor="w", pady=(0, 10))
+
         group = None
         group_inputs = []
 
