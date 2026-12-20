@@ -6,7 +6,7 @@ import paths
 import envvars
 import log
 import sober
-
+import stretch
 
 class LaunchError(Exception):
     pass

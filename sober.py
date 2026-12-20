@@ -7,6 +7,7 @@ import select
 import time
 
 import log
+import stretch
 
 SOBER_APP_ID = "org.vinegarhq.Sober"
 REMOTE = "flathub"
