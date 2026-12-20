@@ -36,7 +36,7 @@ def build_sober_command(url=None):
     args += [paths.SOBER_APP_ID]
     if url:
         args.append(url)
-    return args
+    return stretch.wrap_command(args)
 
 
 def launch(url=None, stdout=None, stderr=None, env=None):
