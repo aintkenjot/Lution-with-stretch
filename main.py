@@ -18,6 +18,7 @@ import paths
 import log
 import sober
 import sync
+import stretch
 
 log.install_hooks()
 
